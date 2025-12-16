@@ -1,0 +1,17 @@
+[logger]
+level = "error"
+
+[client]
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 200
+enableCORS = false
+enableXsrfProtection = true
+
+# 禁用文件监控器，减少警告
+fileWatcherType = "none"
+port = 8501
